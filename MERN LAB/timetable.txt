@@ -1,0 +1,11 @@
+<html>
+<head><title>table</title>
+</head>
+<body>
+<table>
+<tr align center><th>day</th><th>1</th><th>2</th><th>3</th><th rowspan=4>break</th><th>4</th><th>5</th><th>6</th><th>7</th></tr>
+<tr><td>monday</td><td colspan=3>c++</td><td>toc</td><td>col span=2<psa</td><td>psa</td><td>c++</td></tr>
+<tr><td>tuesday</td><td>toc</td><td>dbms</td><td>dbms</td><td>mern</td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<html>
+<head>
+<title>RegEx object example</title>
+</head>
+<body>
+<h2>using RegEx object methods(simple version)</h2>
+<script>
+var text="Aditya is coding.";
+var pattern=/Aditya/;
+document.write("<b>Does the text contain 'Aditya'?:</b> " + pattern.test(text) + "<br>");
+var result=text.match(pattern);
+document.write("<b>Match result:</b> " + result + "<br>");
+</script>
+</body>
+</html>
